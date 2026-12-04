@@ -1,0 +1,7 @@
+Django>=6.0,<6.2
+djangorestframework>=3.16
+numpy>=2.0
+scipy>=1.14
+requests>=2.32
+python-dotenv>=1.0
+gunicorn>=23.0
